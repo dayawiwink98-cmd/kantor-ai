@@ -39,5 +39,38 @@
       "Part 3: Bima menguji peniru Laras dengan rahasia palsu dan menyadari sosok itu tahu segalanya. Saat memutar CCTV malam pertama, Bima menemukan plot twist tragis: dirinya sendiri yang membuka pintu dari luar pada pukul 03.00 pagi untuk mengundang entitas gaib masuk."
     ],
     "cliffhanger": "Jadi, siapa sebenarnya aku yang sedang berdiri menonton rekaman ini?"
+  },
+  "Suara di Baby Monitor": {
+    "narator": "Rina",
+    "tokoh": [
+      {
+        "nama": "Rina",
+        "gender": "wanita",
+        "rambut": "kuncir",
+        "kulit": "sawo",
+        "baju": "abu",
+        "kacamata": false
+      },
+      {
+        "nama": "Aldi",
+        "gender": "pria",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "hitam",
+        "kacamata": false
+      },
+      {
+        "nama": "Kirana",
+        "gender": "wanita",
+        "rambut": "pendek",
+        "kulit": "terang",
+        "baju": "putih",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Rina dan Aldi menyadari Kirana sering bangun jam 02:00 dan melihat ke sudut kamar. Saat memutar rekaman baby monitor, Rina melihat kursi goyang berayun sendiri dan ada sosok bayangan kecil yang duduk di sana sambil menoleh ke arah kamera."
+    ],
+    "cliffhanger": "Sebuah bayangan anak kecil tak dikenal duduk di kursi goyang kamar Kirana dan menatap lurus ke kamera monitor."
   }
 }
