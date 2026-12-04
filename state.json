@@ -85,5 +85,30 @@
       "Part 3: Rina mengembalikan boneka tua ke gudang belakang dan gangguan nyanyian anak kecil di kamar Kirana berhenti. Namun, rekaman CCTV terbaru jam dua malam memperlihatkan suara perempuan dewasa bernyanyi yang berasal dari Rina sendiri saat tidur pulas. Sosok misterius berdiri tepat di samping tempat tidur mereka."
     ],
     "cliffhanger": "Ternyata selama ini aku yang melanjutkan nyanyian itu setiap malam."
+  },
+  "Voice Note dari Nomor Sendiri": {
+    "narator": "Dinda",
+    "tokoh": [
+      {
+        "nama": "Dinda",
+        "gender": "wanita",
+        "rambut": "hijab",
+        "kulit": "sawo",
+        "baju": "abu",
+        "kacamata": false
+      },
+      {
+        "nama": "Maya",
+        "gender": "wanita",
+        "rambut": "pendek",
+        "kulit": "terang",
+        "baju": "putih",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Dinda mendapat pesan suara dari nomor ponselnya sendiri pukul tiga lewat tujuh pagi yang melarangnya membuka pintu kamar hingga azan. Saat pintu diketuk oleh suara Maya yang meminta tolong, pesan suara kedua memberi tahu bahwa Maya sudah pindah bulan lalu. Ketukan berhenti, namun suara Maya justru terdengar dari dalam kamar Dinda."
+    ],
+    "cliffhanger": "Ketukan pintu terhenti dan suara Maya yang meminta tolong kini terdengar tepat di dalam kamar Dinda."
   }
 }
