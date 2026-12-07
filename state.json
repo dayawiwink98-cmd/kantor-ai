@@ -112,5 +112,30 @@
       "Part 3: Dinda panik dan memutuskan merekam pesan suara peringatan ke nomornya sendiri. Ternyata pesan suara tersebut terkirim ke masa lalu, tepat di Part 1. Dinda menyadari bahwa ia telah terjebak dalam kalang waktu dan kini menjadi sosok yang mengetuk pintu kamar dari luar."
     ],
     "cliffhanger": "Kini Dinda sendiri yang mengetuk pintu kamar dari lorong luar, berusaha memperingatkan dirinya di masa lalu."
+  },
+  "Lift Lantai 13": {
+    "narator": "Rio",
+    "tokoh": [
+      {
+        "nama": "Rio",
+        "gender": "pria",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "abu",
+        "kacamata": false
+      },
+      {
+        "nama": "Sosok",
+        "gender": "pria",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "abu",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Rio tinggal di lantai 9 apartemen 12 lantai. Setiap jam 23.13, lift yang dinaikinya selalu berhenti di lantai 13 misterius yang lorongnya identik dengan lantainya. Ketika merekam dengan ponsel, Rio melihat pintu unit rumahnya sendiri terbuka dan ada sosok mengenakan baju persis dirinya sedang duduk di dalam."
+    ],
+    "cliffhanger": "Rio melihat sosok yang persis seperti dirinya sedang duduk di meja makan unitnya di lantai 13."
   }
 }
