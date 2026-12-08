@@ -131,11 +131,20 @@
         "kulit": "sawo",
         "baju": "abu",
         "kacamata": false
+      },
+      {
+        "nama": "Satpam",
+        "gender": "pria",
+        "rambut": "pendek",
+        "kulit": "gelap",
+        "baju": "biru",
+        "kacamata": false
       }
     ],
     "ringkasan": [
-      "Part 1: Rio tinggal di lantai 9 apartemen 12 lantai. Setiap jam 23.13, lift yang dinaikinya selalu berhenti di lantai 13 misterius yang lorongnya identik dengan lantainya. Ketika merekam dengan ponsel, Rio melihat pintu unit rumahnya sendiri terbuka dan ada sosok mengenakan baju persis dirinya sedang duduk di dalam."
+      "Part 1: Rio tinggal di lantai 9 apartemen 12 lantai. Setiap jam 23.13, lift yang dinaikinya selalu berhenti di lantai 13 misterius yang lorongnya identik dengan lantainya. Ketika merekam dengan ponsel, Rio melihat pintu unit rumahnya sendiri terbuka dan ada sosok mengenakan baju persis dirinya sedang duduk di dalam.",
+      "Part 2: Rio bertanya kepada satpam dan mengetahui bahwa lantai 13 dulunya ada tetapi ditutup setelah ada penghuni yang hilang secara misterius. Malam harinya jam 23.13, Rio memilih pulang lewat tangga darurat. Namun sampai di lantai 9, pintu unit rumahnya terkunci dari dalam dan terdengar suara dari dalam bertanya 'siapa di situ?'."
     ],
-    "cliffhanger": "Rio melihat sosok yang persis seperti dirinya sedang duduk di meja makan unitnya di lantai 13."
+    "cliffhanger": "Rio terkejut karena suara yang bertanya dari dalam unit rumahnya yang terkunci adalah suaranya sendiri."
   }
 }
