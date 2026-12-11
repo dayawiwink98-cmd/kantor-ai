@@ -158,11 +158,20 @@
         "kulit": "sawo",
         "baju": "abu",
         "kacamata": false
+      },
+      {
+        "nama": "Ibu",
+        "gender": "wanita",
+        "rambut": "hijab",
+        "kulit": "sawo",
+        "baju": "kuning",
+        "kacamata": false
       }
     ],
     "ringkasan": [
-      "Part 1: Hendra memotret foto keluarga Lebaran dan menyadari ada anak laki-laki tak dikenal berbaju putih di foto tersebut. Saat membuka album foto lama 7 tahun terakhir, anak itu selalu ada dan posisinya makin mendekat ke Hendra. Di foto terbaru, anak misterius itu sudah berada persis di belakang Hendra."
+      "Part 1: Hendra memotret foto keluarga Lebaran dan menyadari ada anak laki-laki tak dikenal berbaju putih di foto tersebut. Saat membuka album foto lama 7 tahun terakhir, anak itu selalu ada dan posisinya makin mendekat ke Hendra. Di foto terbaru, anak misterius itu sudah berada persis di belakang Hendra.",
+      "Part 2: Hendra menanyakan keberadaan anak berbaju putih di foto keluarga pada Ibunya. Ibu yang syok kemudian mengambil kotak tua berisi gelang bayi perak dengan nama tergores. Hendra mencoba mengambil foto timer baru dan menemukan anak itu kini menatap langsung ke kamera, sebelum Ibunya membongkar fakta bahwa Hendra dulu tidak lahir sendirian."
     ],
-    "cliffhanger": "Padahal dia berdiri tepat di belakangku sambil memegang pundakku."
+    "cliffhanger": "Ibu berbisik, 'Kamu dulu tidak sendiri.'"
   }
 }
