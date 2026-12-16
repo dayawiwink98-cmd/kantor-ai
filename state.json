@@ -201,5 +201,22 @@
       "Part 3: Sari membaca lembar terakhir diary Wulan yang mengungkap bahwa Wulan pernah menjawab panggilan kamar mandi sehingga suaranya dicuri. Pada jam satu lewat sepuluh malam, Sari terkejut mendengarkan suara dirinya sendiri memanggil dari dalam kamar mandi. Di saat bersamaan, sosok Wulan yang asli muncul di lorong gelap dan menyuruh Sari untuk tetap diam."
     ],
     "cliffhanger": "Wulan yang asli menempelkan jari di bibirnya, menyuruhku diam selagi suaraku sendiri terus memanggil dari dalam kamar mandi."
+  },
+  "Penumpang Terakhir": {
+    "narator": "Fajar",
+    "tokoh": [
+      {
+        "nama": "Fajar",
+        "gender": "pria",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "abu",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Fajar menerima orderan misterius setiap jam 00.00 dari lokasi yang sama. Penumpangnya wanita berjaket abu-abu yang tak pernah bicara dan selalu meninggalkan jok basah. Ketika melihat spion, sosok tersebut tidak memiliki pantulan bayangan. Order malam ketiga berhenti di depan pintu pemakaman, dan terungkap bahwa nama pelanggan pada aplikasi adalah nama Fajar sendiri."
+    ],
+    "cliffhanger": "Nama pemesan misterius di aplikasi ojek online adalah Fajar."
   }
 }
