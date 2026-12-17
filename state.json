@@ -212,11 +212,28 @@
         "kulit": "sawo",
         "baju": "abu",
         "kacamata": false
+      },
+      {
+        "nama": "Pak Rudi",
+        "gender": "pria",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "hitam",
+        "kacamata": false
+      },
+      {
+        "nama": "Wanita",
+        "gender": "wanita",
+        "rambut": "panjang",
+        "kulit": "terang",
+        "baju": "abu",
+        "kacamata": false
       }
     ],
     "ringkasan": [
-      "Part 1: Fajar menerima orderan misterius setiap jam 00.00 dari lokasi yang sama. Penumpangnya wanita berjaket abu-abu yang tak pernah bicara dan selalu meninggalkan jok basah. Ketika melihat spion, sosok tersebut tidak memiliki pantulan bayangan. Order malam ketiga berhenti di depan pintu pemakaman, dan terungkap bahwa nama pelanggan pada aplikasi adalah nama Fajar sendiri."
+      "Part 1: Fajar menerima orderan misterius setiap jam 00.00 dari lokasi yang sama. Penumpangnya wanita berjaket abu-abu yang tak pernah bicara dan selalu meninggalkan jok basah. Ketika melihat spion, sosok tersebut tidak memiliki pantulan bayangan. Order malam ketiga berhenti di depan pintu pemakaman, dan terungkap bahwa nama pelanggan pada aplikasi adalah nama Fajar sendiri.",
+      "Part 2: Fajar menelusuri lokasi penjemputan misterius dan mendapati rumah kosong bekas kecelakaan fatal lima tahun lalu. Menurut cerita Pak Rudi, tiap tahun ada driver yang menghilang setelah mengantar hantu wanita tersebut. Malam harinya, wanita berjaket abu-abu itu naik ke motor Fajar dan untuk pertama kalinya berbicara, yakni menyebutkan alamat rumah milik Fajar."
     ],
-    "cliffhanger": "Nama pemesan misterius di aplikasi ojek online adalah Fajar."
+    "cliffhanger": "Wanita misterius berjaket abu-abu itu akhirnya berbicara dan menyebutkan alamat rumah tempat Fajar tinggal."
   }
 }
