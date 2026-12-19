@@ -236,5 +236,22 @@
       "Part 3: Fajar mengantar wanita misterius ke alamat rumahnya sendiri dan berhenti di tempat kecelakaan lima tahun lalu. Di sana ia menemukan berita kecelakaan tua yang mencantumkan namannya sendiri sebagai korban tewas. Fajar akhirnya sadar bahwa ia bukan pengemudi ojek online, melainkan arwah yang selama ini dibimbing oleh penumpangnya untuk pulang."
     ],
     "cliffhanger": "Motor Fajar tertinggal di pinggir jalan tanpa pengemudi, di bawah lampu jalan yang mati."
+  },
+  "Shift Malam Minimarket": {
+    "narator": "Tika",
+    "tokoh": [
+      {
+        "nama": "Tika",
+        "gender": "wanita",
+        "rambut": "hijab",
+        "kulit": "sawo",
+        "baju": "biru",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Tika bekerja sebagai kasir shift malam dan selalu didatangi pria berjas hujan basah pada pukul 02.13. Saat memeriksa CCTV, Tika terkejut karena sosok pria itu tidak terekam sama sekali, sementara barang dan uang bergerak sendiri. Di akhir cerita, pria misterius itu datang kembali namun bukan untuk membeli air, melainkan menunjuk Tika dan menyuruhnya ikut."
+    ],
+    "cliffhanger": "Pria berjas hujan misterius menunjuk Tika dan mengajaknya pergi bersama."
   }
 }
