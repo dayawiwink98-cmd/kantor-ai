@@ -247,11 +247,20 @@
         "kulit": "sawo",
         "baju": "biru",
         "kacamata": false
+      },
+      {
+        "nama": "Pak Joko",
+        "gender": "pria",
+        "rambut": "botak",
+        "kulit": "sawo",
+        "baju": "merah",
+        "kacamata": true
       }
     ],
     "ringkasan": [
-      "Part 1: Tika bekerja sebagai kasir shift malam dan selalu didatangi pria berjas hujan basah pada pukul 02.13. Saat memeriksa CCTV, Tika terkejut karena sosok pria itu tidak terekam sama sekali, sementara barang dan uang bergerak sendiri. Di akhir cerita, pria misterius itu datang kembali namun bukan untuk membeli air, melainkan menunjuk Tika dan menyuruhnya ikut."
+      "Part 1: Tika bekerja sebagai kasir shift malam dan selalu didatangi pria berjas hujan basah pada pukul 02.13. Saat memeriksa CCTV, Tika terkejut karena sosok pria itu tidak terekam sama sekali, sementara barang dan uang bergerak sendiri. Di akhir cerita, pria misterius itu datang kembali namun bukan untuk membeli air, melainkan menunjuk Tika dan menyuruhnya ikut.",
+      "Part 2: Tika menanyakan rahasia shift malam kepada Pak Joko, kasir senior. Pak Joko mengungkapkan bahwa kasir shift malam selalu berganti setiap tahun karena hilang secara misterius. Saat memperlihatkan foto-foto lama, Tika syok melihat wajah dan nama kasir bertahun-tahun lalu sama persis dengan dirinya. Tika terjebak di dalam minimarket saat pintu otomatis mendadak terkunci sendiri pada pukul 02.12."
     ],
-    "cliffhanger": "Pria berjas hujan misterius menunjuk Tika dan mengajaknya pergi bersama."
+    "cliffhanger": "Pintu kaca toko mendadak terkunci rapat dari luar pada pukul 02.12 tanpa ada satu orang pun di luar sana."
   }
 }
